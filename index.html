@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Online Quiz System</h2>
+
+<!-- Login -->
+<div id="login">
+  <input type="text" id="username" placeholder="Enter your name">
+  <button onclick="startQuiz()">Start Quiz</button>
+</div>
+
+<!-- Quiz -->
+<div id="quiz-container" style="display:none;">
+  <p id="timer">Time: 30</p>
+  <p id="question"></p>
+
+  <button class="option"></button>
+  <button class="option"></button>
+  <button class="option"></button>
+  <button class="option"></button>
+
+  <button onclick="nextQuestion()">Next</button>
+</div>
+
+<!-- Result -->
+<div id="result" style="display:none;">
+  <h3 id="finalScore"></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
